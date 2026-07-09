@@ -1,0 +1,315 @@
+{
+  "products":[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "image":"/headphone.jpg",
+    "rating": 5,
+    "price": 1999,
+    "description": "High quality wireless headphones with noise cancellation.",
+     "brand": "Sony",
+      "category": "Electronics",
+      "stock": 25,
+      "color": "Black",
+      "warranty": "1 Year",
+      "features": [
+        "Noise Cancellation",
+        "Bluetooth 5.2",
+        "30 Hours Battery",
+        "Fast Charging"
+      ]
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "image":"/watch.jpg",
+    "rating": 4,
+    "price": 2499,
+    "description": "Fitness tracking smartwatch with heart rate monitor.",
+     "brand": "Realme",
+      "category": "Wearables",
+      "stock": 18,
+      "color": "Black",
+      "warranty": "1 Year",
+      "features": [
+        "Heart Rate Monitor",
+        "Sleep Tracking",
+        "Water Resistant",
+        "Bluetooth Calling"
+      ]
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "image": "/shoe.jpg",
+    "rating": 5,
+    "price": 1599,
+    "description": "Comfortable running shoes for daily workouts.",
+     "brand": "Nike",
+      "category": "Footwear",
+      "stock": 30,
+      "color": "Orange",
+      "warranty": "6 Months",
+      "features": [
+        "Lightweight",
+        "Breathable Mesh",
+        "Rubber Sole",
+        "Anti-Slip Grip"
+      ]
+  },
+  {
+    "id": 4,
+    "name": "Laptop Backpack",
+    "image": "/bag.webp",
+    "rating": 4,
+    "price": 899,
+    "description": "Water resistant backpack with laptop compartment.",
+    "brand": "Wildcraft",
+      "category": "Bags",
+      "stock": 40,
+      "color": "Black",
+      "warranty": "1 Year",
+      "features": [
+        "Water Resistant",
+        "15.6-inch Laptop Compartment",
+        "USB Charging Port",
+        "Multiple Pockets"
+      ]
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "image": "/speaker.jpg",
+    "rating": 5,
+    "price": 1299,
+    "description": "Portable speaker with powerful bass sound.",
+    "brand": "JBL",
+      "category": "Audio",
+      "stock": 20,
+      "color": "Black",
+      "warranty": "1 Year",
+      "features": [
+        "Deep Bass",
+        "Bluetooth 5.0",
+        "12 Hours Battery",
+        "Water Resistant"
+      ]
+  },
+  {
+    "id": 6,
+    "name": "Gaming Mouse",
+    "image": "/mouse.jpg",
+    "rating": 4,
+    "price": 799,
+    "description": "Ergonomic gaming mouse with RGB lighting.",
+      "brand": "Logitech",
+      "category": "Accessories",
+      "stock": 35,
+      "color": "Black",
+      "warranty": "2 Years",
+      "features": [
+        "RGB Lighting",
+        "7200 DPI",
+        "Programmable Buttons",
+        "Ergonomic Design"
+      ]
+  },
+  {
+    "id": 7,
+    "name": "Coffee Maker",
+    "image": "/coffee.jpg",
+    "rating": 4,
+    "price": 3499,
+    "description": "Automatic coffee maker for home and office use.",
+    "brand": "Philips",
+      "category": "Home Appliances",
+      "stock": 12,
+      "color": "Grey",
+      "warranty": "2 Years",
+      "features": [
+        "Auto Brew",
+        "1.5L Capacity",
+        "Keep Warm Function",
+        "Reusable Filter"
+      ]
+  },
+  {
+    "id": 8,
+    "name": "Mobile Phone",
+    "image": "/phone.webp",
+    "rating": 5,
+    "price": 159999,
+    "description": "Latest smartphone with advanced features.",
+    "brand": "Iphone",
+      "category": "Mobiles",
+      "stock": 15,
+      "color": "Midnight Blue",
+      "warranty": "1 Year",
+      "features": [
+        "6.7-inch AMOLED Display",
+        "128GB Storage",
+        "5000mAh Battery",
+        "50MP Camera"
+      ]
+  }
+],
+
+"viewdetails":[
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "image": "/headphone.jpg",
+      "rating": 5,
+      "price": 1999,
+      "description": "High quality wireless headphones with noise cancellation.",
+      "brand": "Sony",
+      "category": "Electronics",
+      "stock": 25,
+      "color": "Black",
+      "warranty": "1 Year",
+      "features": [
+        "Noise Cancellation",
+        "Bluetooth 5.2",
+        "30 Hours Battery",
+        "Fast Charging"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "image": "/watch.jpg",
+      "rating": 4,
+      "price": 2499,
+      "description": "Fitness tracking smartwatch with heart rate monitor.",
+      "brand": "Realme",
+      "category": "Wearables",
+      "stock": 18,
+      "color": "Silver",
+      "warranty": "1 Year",
+      "features": [
+        "Heart Rate Monitor",
+        "Sleep Tracking",
+        "Water Resistant",
+        "Bluetooth Calling"
+      ]
+    },
+     {
+      "id": 3,
+      "name": "Running Shoes",
+      "image": "/shoe.jpg",
+      "rating": 5,
+      "price": 1599,
+      "description": "Comfortable running shoes for daily workouts.",
+      "brand": "Nike",
+      "category": "Footwear",
+      "stock": 30,
+      "color": "Blue",
+      "warranty": "6 Months",
+      "features": [
+        "Lightweight",
+        "Breathable Mesh",
+        "Rubber Sole",
+        "Anti-Slip Grip"
+      ]
+    },
+      {
+      "id": 4,
+      "name": "Laptop Backpack",
+      "image": "/bag.webp",
+      "rating": 4,
+      "price": 899,
+      "description": "Water resistant backpack with laptop compartment.",
+      "brand": "Wildcraft",
+      "category": "Bags",
+      "stock": 40,
+      "color": "Grey",
+      "warranty": "1 Year",
+      "features": [
+        "Water Resistant",
+        "15.6-inch Laptop Compartment",
+        "USB Charging Port",
+        "Multiple Pockets"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Speaker",
+      "image": "/speaker.jpg",
+      "rating": 5,
+      "price": 1299,
+      "description": "Portable speaker with powerful bass sound.",
+      "brand": "JBL",
+      "category": "Audio",
+      "stock": 20,
+      "color": "Red",
+      "warranty": "1 Year",
+      "features": [
+        "Deep Bass",
+        "Bluetooth 5.0",
+        "12 Hours Battery",
+        "Water Resistant"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Gaming Mouse",
+      "image": "/mouse.jpg",
+      "rating": 4,
+      "price": 799,
+      "description": "Ergonomic gaming mouse with RGB lighting.",
+      "brand": "Logitech",
+      "category": "Accessories",
+      "stock": 35,
+      "color": "Black",
+      "warranty": "2 Years",
+      "features": [
+        "RGB Lighting",
+        "7200 DPI",
+        "Programmable Buttons",
+        "Ergonomic Design"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Coffee Maker",
+      "image": "/coffee.jpg",
+      "rating": 4,
+      "price": 3499,
+      "description": "Automatic coffee maker for home and office use.",
+      "brand": "Philips",
+      "category": "Home Appliances",
+      "stock": 12,
+      "color": "Black",
+      "warranty": "2 Years",
+      "features": [
+        "Auto Brew",
+        "1.5L Capacity",
+        "Keep Warm Function",
+        "Reusable Filter"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Mobile Phone",
+      "image": "/phone.webp",
+      "rating": 5,
+      "price": 15999,
+      "description": "Latest smartphone with advanced features.",
+      "brand": "Samsung",
+      "category": "Mobiles",
+      "stock": 15,
+      "color": "Midnight Blue",
+      "warranty": "1 Year",
+      "features": [
+        "6.7-inch AMOLED Display",
+        "128GB Storage",
+        "5000mAh Battery",
+        "50MP Camera"
+      ]
+    }
+
+]
+}
+
+
+
