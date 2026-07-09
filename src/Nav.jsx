@@ -10,7 +10,7 @@ function Nav({search,setSearch}) {
           {/* Logo */}
           <div className="col-12 col-md-2 text-center text-md-start">
             <img
-              src="\public\logo.webp"
+              src="\logo.webp"
               alt="Logo"
               width="60"
               height="60"
